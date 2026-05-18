@@ -1,0 +1,5 @@
+{
+  "name": "twittox",
+  "private": true,
+  "workspaces": ["server", "client"]
+}
